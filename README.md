@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Relay – Comunidade de Programação | Global Technology Community" width="100%" />
+  <img src="assets/banner.png" alt="Relay – Comunidade de Programação | Global Technology Community" width="100%" />
 
   <h3>Comunidade de programação para aprender, ensinar e construir juntos</h3>
 
   <a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">
-    <img src="https://img.shields.io/badge/💬_Entrar_na_comunidade-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Entrar na comunidade" height="44" />
+    <img src="https://img.shields.io/badge/Entrar_na_comunidade-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Entrar na comunidade" height="44" />
   </a>
 
   <br/><br/>
@@ -16,7 +16,9 @@
 
 ---
 
-## 👋 Sobre a comunidade
+<a id="sobre-a-comunidade"></a>
+
+## <img src="assets/icons/people.svg" height="24" alt="" /> Sobre a comunidade
 
 A **Relay** é uma comunidade de programação com grupos de Python, Web, IA, criação de apps, vagas e eventos. Um espaço para **unir programadores** de todos os níveis: aprender, ensinar, trocar experiências e construir projetos juntos.
 
@@ -29,19 +31,21 @@ Este repositório reúne as **regras de todos os grupos** e o [site da comunidad
 
 | | Tema | Descrição |
 |---|---|---|
-| 💻 | **Programação** | Python, Web, Software Engineering e muito mais |
-| 🤖 | **Inteligência Artificial** | Agentes, modelos, automações e Machine Learning |
-| 📱 | **Criação de apps** | Do protótipo ao app publicado, inclusive com IA |
-| 📚 | **Artigos e pesquisas** | Conteúdo para estudar e se aprofundar |
-| 💼 | **Carreira e vagas** | Oportunidades e dicas para evoluir na área |
-| 🗓️ | **Eventos** | Encontros, palestras e lives |
-| 💡 | **Hub de conhecimento** | Dúvidas, dicas e troca de ideias |
-| 📰 | **Novidades tech** | O que acontece no mundo da tecnologia |
+| <img src="assets/icons/code-slash.svg" height="20" alt="" /> | **Programação** | Python, Web, Software Engineering e muito mais |
+| <img src="assets/icons/robot.svg" height="20" alt="" /> | **Inteligência Artificial** | Agentes, modelos, automações e Machine Learning |
+| <img src="assets/icons/phone.svg" height="20" alt="" /> | **Criação de apps** | Do protótipo ao app publicado, inclusive com IA |
+| <img src="assets/icons/book.svg" height="20" alt="" /> | **Artigos e pesquisas** | Conteúdo para estudar e se aprofundar |
+| <img src="assets/icons/briefcase.svg" height="20" alt="" /> | **Carreira e vagas** | Oportunidades e dicas para evoluir na área |
+| <img src="assets/icons/calendar-event.svg" height="20" alt="" /> | **Eventos** | Encontros, palestras e lives |
+| <img src="assets/icons/lightbulb.svg" height="20" alt="" /> | **Hub de conhecimento** | Dúvidas, dicas e troca de ideias |
+| <img src="assets/icons/newspaper.svg" height="20" alt="" /> | **Novidades tech** | O que acontece no mundo da tecnologia |
 
-## 🚀 Como entrar
+<a id="como-entrar"></a>
+
+## <img src="assets/icons/box-arrow-in-right.svg" height="24" alt="" /> Como entrar
 
 1. Clique em **[Entrar na comunidade](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh)**;
-2. Leia as [regras gerais](#-regras-gerais);
+2. Leia as [regras gerais](#regras-gerais);
 3. Apresente-se, tire dúvidas e compartilhe o que você sabe.
 
 Também temos servidor no **Discord**, com o widget no [site da comunidade](index.html#discord).
@@ -50,34 +54,38 @@ Entre direto no grupo do seu interesse:
 
 | Grupo | Link |
 |---|---|
-| 💻 **Programação** | [Entrar no grupo](https://chat.whatsapp.com/E0lwNeGjJun1uhL0kjjoP6) |
-| 📚 **Artigos e pesquisas** | [Entrar no grupo](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh) |
-| 💼 **Carreira e vagas** | [Entrar no grupo](https://chat.whatsapp.com/EjISc2LWrZA3JNvacC6ui7?mode=gi_t) |
+| <img src="assets/icons/code-slash.svg" height="18" alt="" /> **Programação** | [Entrar no grupo](https://chat.whatsapp.com/E0lwNeGjJun1uhL0kjjoP6) |
+| <img src="assets/icons/book.svg" height="18" alt="" /> **Artigos e pesquisas** | [Entrar no grupo](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh) |
+| <img src="assets/icons/briefcase.svg" height="18" alt="" /> **Carreira e vagas** | [Entrar no grupo](https://chat.whatsapp.com/EjISc2LWrZA3JNvacC6ui7?mode=gi_t) |
 
 <div align="center">
   <a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">
-    <img src="https://img.shields.io/badge/💬_Entrar_agora-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Entrar agora" />
+    <img src="https://img.shields.io/badge/Entrar_agora-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Entrar agora" />
   </a>
 </div>
 
-## 📑 Sumário
+<a id="sumario"></a>
 
-- [Sobre a comunidade](#-sobre-a-comunidade)
-- [Como entrar](#-como-entrar)
-- [Regras gerais](#-regras-gerais)
-- [Permitido](#-permitido)
-- [Proibido](#-proibido)
-- [Liberado apenas com permissão](#-liberado-apenas-com-permissão)
-- [Especial para o grupo de vagas](#-especial-para-o-grupo-de-vagas)
-- [Uso de IA](#-uso-de-ia)
-- [Etiqueta para perguntas](#️-etiqueta-para-perguntas)
-- [Penalidades](#️-penalidades)
-- [Site da comunidade](#-site-da-comunidade)
-- [Dedicatória](#️-dedicatória)
-- [Contribuições](#-contribuições)
-- [Licença](#-licença)
+## <img src="assets/icons/list-ul.svg" height="24" alt="" /> Sumário
 
-## 📜 Regras gerais
+- [Sobre a comunidade](#sobre-a-comunidade)
+- [Como entrar](#como-entrar)
+- [Regras gerais](#regras-gerais)
+- [Permitido](#permitido)
+- [Proibido](#proibido)
+- [Liberado apenas com permissão](#liberado-apenas-com-permissao)
+- [Especial para o grupo de vagas](#especial-para-o-grupo-de-vagas)
+- [Uso de IA](#uso-de-ia)
+- [Etiqueta para perguntas](#etiqueta-para-perguntas)
+- [Penalidades](#penalidades)
+- [Site da comunidade](#site-da-comunidade)
+- [Dedicatória](#dedicatoria)
+- [Contribuições](#contribuicoes)
+- [Licença](#licenca)
+
+<a id="regras-gerais"></a>
+
+## <img src="assets/icons/journal-text.svg" height="24" alt="" /> Regras gerais
 
 1. **Respeito acima de tudo.** Sem ofensas, discriminação, assédio ou discurso de ódio. Divergir é normal, atacar pessoas não.
 2. **Foco em tecnologia.** Programação, IA, dados, segurança, infraestrutura, carreira e inovação. Assuntos fora do tema vão para o canal de off-topic.
@@ -92,7 +100,9 @@ Entre direto no grupo do seu interesse:
 11. **Seja inclusivo.** A comunidade é global: tenha paciência com diferenças de idioma, cultura e nível de experiência.
 12. **Decisões da moderação.** A equipe pode apagar conteúdo e aplicar advertência, silenciamento ou banimento. Contestações devem ser feitas em privado, com respeito.
 
-## ✔ Permitido
+<a id="permitido"></a>
+
+## <img src="assets/icons/check-circle.svg" height="24" alt="" /> Permitido
 
 - Falar sobre qualquer linguagem de programação;
 - Compartilhar conhecimento, independente da fonte;
@@ -100,7 +110,9 @@ Entre direto no grupo do seu interesse:
 - Divergir de opiniões, sempre com respeito;
 - Pedir para ser adm (a resposta é não).
 
-## ❌ Proibido
+<a id="proibido"></a>
+
+## <img src="assets/icons/slash-circle.svg" height="24" alt="" /> Proibido
 
 - Qualquer forma de spam;
 - Pedir dinheiro, doações ou coisas semelhantes;
@@ -109,25 +121,33 @@ Entre direto no grupo do seu interesse:
 - Gore e conteúdo violento;
 - Ofensas, assédio e discriminação.
 
-## ❔ Liberado apenas com permissão
+<a id="liberado-apenas-com-permissao"></a>
+
+## <img src="assets/icons/question-circle.svg" height="24" alt="" /> Liberado apenas com permissão
 
 - Compartilhar links de grupo ou eventos;
 - Enviar propagandas ou links de afiliado;
 - Venda de dispositivos que façam sentido pro mundo dev;
 - Pautas ideológicas ou com viés político.
 
-## 💼 Especial para o grupo de vagas
+<a id="especial-para-o-grupo-de-vagas"></a>
+
+## <img src="assets/icons/briefcase.svg" height="24" alt="" /> Especial para o grupo de vagas
 
 - Apenas divulgação de vagas para devs;
 - Sem conversas paralelas/off-topic;
 - Permitido tirar dúvidas sobre as vagas divulgadas.
 
-## 🤖 Uso de IA
+<a id="uso-de-ia"></a>
+
+## <img src="assets/icons/robot.svg" height="24" alt="" /> Uso de IA
 
 - Permitido para acrescentar informação ao contexto;
 - Em conversas informais pode ser usado com menor moderação, porém respeitando as regras gerais.
 
-## 🏷️ Etiqueta para perguntas
+<a id="etiqueta-para-perguntas"></a>
+
+## <img src="assets/icons/tag.svg" height="24" alt="" /> Etiqueta para perguntas
 
 1. Formule suas perguntas de maneira clara e objetiva;
 2. Faça uma busca prévia na internet antes de perguntar;
@@ -144,7 +164,9 @@ Entre direto no grupo do seu interesse:
 
 As dicas de etiqueta para perguntas servem como guia para formular suas perguntas de maneira adequada e obter respostas mais úteis e eficientes. Mantenha em mente que a colaboração e o respeito são fundamentais para o seu sucesso.
 
-## ⚠️ Penalidades
+<a id="penalidades"></a>
+
+## <img src="assets/icons/exclamation-triangle.svg" height="24" alt="" /> Penalidades
 
 | Infração | Consequência |
 |---|---|
@@ -153,7 +175,9 @@ As dicas de etiqueta para perguntas servem como guia para formular suas pergunta
 | 3ª | Remoção do grupo |
 | Graves (regras 1, 5 e 9) | Banimento imediato |
 
-## 🌐 Site da comunidade
+<a id="site-da-comunidade"></a>
+
+## <img src="assets/icons/globe2.svg" height="24" alt="" /> Site da comunidade
 
 O repositório inclui uma landing page ([`index.html`](index.html), [`css/style.css`](css/style.css) e [`js/main.js`](js/main.js)), pronta para o **GitHub Pages**:
 
@@ -173,7 +197,9 @@ O mural usa o [Utterances](https://utteranc.es), que guarda cada opinião como u
 
 Quem opina precisa de uma conta no GitHub. Enquanto o `data-repo` não for configurado, o site mostra botões para opinar no WhatsApp e no Discord.
 
-## 🕊️ Dedicatória
+<a id="dedicatoria"></a>
+
+## <img src="assets/icons/heart.svg" height="24" alt="" /> Dedicatória
 
 > Esta comunidade é dedicada ao **professor Rafinha, da FIEC**, e a todos que aprenderam com ele.
 
@@ -204,7 +230,9 @@ Dedicamos a Relay ao professor Rafinha, que marcou a vida de quem teve a chance 
 
 Administra um grupo de programação ou tecnologia? [Entre na comunidade](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh) e fale com a gente.
 
-## 💪 Contribuições
+<a id="contribuicoes"></a>
+
+## <img src="assets/icons/hand-thumbs-up.svg" height="24" alt="" /> Contribuições
 
 Todo tipo de contribuição é bem-vinda ;)
 
@@ -212,6 +240,8 @@ Se quiser propor novas regras ou discutir as existentes, abra uma [Issue](../../
 
 Para fazer alguma correção ou implementar uma regra aprovada em uma discussão, abra um [Pull Request](../../pulls)
 
-## 📄 Licença
+<a id="licenca"></a>
+
+## <img src="assets/icons/file-earmark-text.svg" height="24" alt="" /> Licença
 
 Todas as informações contidas aqui usam [Creative Commons Zero v1.0 Universal](./LICENSE) como licença.
