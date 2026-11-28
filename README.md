@@ -1,28 +1,69 @@
 <div align="center">
-    <img src="assets/banner.svg" alt="Relay – Global Technology Community" width="100%" />
-    <p><i>As regras de todos os grupos da comunidade</i></p>
+  <img src="assets/banner.svg" alt="Relay – Comunidade de Programação | Global Technology Community" width="100%" />
+
+  <h3>Comunidade de programação para aprender, ensinar e construir juntos</h3>
+
+  <a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">
+    <img src="https://img.shields.io/badge/💬_Entrar_na_comunidade-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Entrar na comunidade" height="44" />
+  </a>
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/licença-CC0_1.0-0a7bff?style=flat-square" alt="Licença CC0 1.0" />
+  <img src="https://img.shields.io/badge/PRs-bem--vindos-00c2ff?style=flat-square" alt="PRs bem-vindos" />
+  <img src="https://img.shields.io/badge/comunidade-global-0a7bff?style=flat-square" alt="Comunidade global" />
 </div>
+
+---
 
 ## 👋 Sobre a comunidade
 
-Um espaço para **unir programadores** de todos os níveis: aprender, ensinar, trocar experiências e construir projetos juntos.
+A **Relay** é uma comunidade de programação com grupos de Python, Web, IA, criação de apps, vagas e eventos. Um espaço para **unir programadores** de todos os níveis: aprender, ensinar, trocar experiências e construir projetos juntos.
+
+Este repositório reúne as **regras de todos os grupos** e o [site da comunidade](index.html).
+
+> [!NOTE]
+> As regras base valem para todos os grupos, porém cada um tem a liberdade de incluir, retirar ou modificar as mesmas da forma que for mais conveniente.
 
 ### O que você encontra aqui
 
-- 💻 **Programação**: Python, Web, Software Engineering e muito mais;
-- 🤖 **Inteligência Artificial**: agentes, modelos, automações e Machine Learning;
-- 📱 **Criação de aplicativos**: do protótipo ao app publicado, inclusive com IA;
-- 📚 **Artigos e pesquisas**: conteúdos para estudar e se aprofundar;
-- 💼 **Carreira e vagas**: oportunidades e dicas para evoluir na área;
-- 🗓️ **Eventos**: encontros, palestras e lives;
-- 💡 **Hub de conhecimento**: dúvidas, dicas e troca de ideias;
-- 📰 **Novidades do mundo tech**.
+| | Tema | Descrição |
+|---|---|---|
+| 💻 | **Programação** | Python, Web, Software Engineering e muito mais |
+| 🤖 | **Inteligência Artificial** | Agentes, modelos, automações e Machine Learning |
+| 📱 | **Criação de apps** | Do protótipo ao app publicado, inclusive com IA |
+| 📚 | **Artigos e pesquisas** | Conteúdo para estudar e se aprofundar |
+| 💼 | **Carreira e vagas** | Oportunidades e dicas para evoluir na área |
+| 🗓️ | **Eventos** | Encontros, palestras e lives |
+| 💡 | **Hub de conhecimento** | Dúvidas, dicas e troca de ideias |
+| 📰 | **Novidades tech** | O que acontece no mundo da tecnologia |
 
-> OBS:> OBS: As regras base são válidas para todos os grupos, porém, cada um possui a liberdade de incluir, retirar ou modificar as mesmas da forma que for mais conveniente.
+## 🚀 Como entrar
+
+1. Clique em **[Entrar na comunidade](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh)**;
+2. Leia as [regras gerais](#-regras-gerais);
+3. Apresente-se, tire dúvidas e compartilhe o que você sabe.
+
+Também temos servidor no **Discord**, com o widget no [site da comunidade](index.html#discord).
+
+Entre direto no grupo do seu interesse:
+
+| Grupo | Link |
+|---|---|
+| 💻 **Programação** | [Entrar no grupo](https://chat.whatsapp.com/E0lwNeGjJun1uhL0kjjoP6) |
+| 📚 **Artigos e pesquisas** | [Entrar no grupo](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh) |
+| 💼 **Carreira e vagas** | [Entrar no grupo](https://chat.whatsapp.com/EjISc2LWrZA3JNvacC6ui7?mode=gi_t) |
+
+<div align="center">
+  <a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">
+    <img src="https://img.shields.io/badge/💬_Entrar_agora-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Entrar agora" />
+  </a>
+</div>
 
 ## 📑 Sumário
 
 - [Sobre a comunidade](#-sobre-a-comunidade)
+- [Como entrar](#-como-entrar)
 - [Regras gerais](#-regras-gerais)
 - [Permitido](#-permitido)
 - [Proibido](#-proibido)
@@ -31,6 +72,8 @@ Um espaço para **unir programadores** de todos os níveis: aprender, ensinar, t
 - [Uso de IA](#-uso-de-ia)
 - [Etiqueta para perguntas](#️-etiqueta-para-perguntas)
 - [Penalidades](#️-penalidades)
+- [Site da comunidade](#-site-da-comunidade)
+- [Dedicatória](#️-dedicatória)
 - [Contribuições](#-contribuições)
 - [Licença](#-licença)
 
@@ -109,6 +152,57 @@ As dicas de etiqueta para perguntas servem como guia para formular suas pergunta
 | 2ª | Silenciamento temporário |
 | 3ª | Remoção do grupo |
 | Graves (regras 1, 5 e 9) | Banimento imediato |
+
+## 🌐 Site da comunidade
+
+O repositório inclui uma landing page ([`index.html`](index.html), [`css/style.css`](css/style.css) e [`js/main.js`](js/main.js)), pronta para o **GitHub Pages**:
+
+1. Vá em **Settings → Pages**;
+2. Em *Build and deployment*, escolha **Deploy from a branch**;
+3. Selecione a branch `main` e a pasta `/ (root)`.
+
+O site fica disponível em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
+
+### Ativar o mural de opiniões
+
+O mural usa o [Utterances](https://utteranc.es), que guarda cada opinião como uma *issue* do repositório:
+
+1. O repositório precisa ser **público** e ter as *Issues* ativadas;
+2. Instale o app [Utterances](https://github.com/apps/utterances) no repositório;
+3. No `index.html`, troque `SEU-USUARIO/NOME-DO-REPOSITORIO` em `data-repo` pelo nome real (por exemplo, `usuario/relay-rules`).
+
+Quem opina precisa de uma conta no GitHub. Enquanto o `data-repo` não for configurado, o site mostra botões para opinar no WhatsApp e no Discord.
+
+## 🕊️ Dedicatória
+
+> Esta comunidade é dedicada ao **professor Rafinha, da FIEC**, e a todos que aprenderam com ele.
+
+Dedicamos a Relay ao professor Rafinha, que marcou a vida de quem teve a chance de aprender com ele. A Relay foi criada para **preservar esse legado** entre os alunos da FIEC que tiveram aula com ele: compartilhar conhecimento, incentivar os estudos e ajudar as pessoas a evoluírem. Mais do que um grupo de arquivos, queremos uma **comunidade, não uma dependência**.
+
+### Materiais de estudo e artigos
+
+- [Cursos](https://drive.google.com/drive/folders/1zCcVSxDThLsilzU_jIkEq-_LOGeeXjsv): pasta no Google Drive;
+- [Livros de Programação e TI](https://github.com/Difnandes/Livros-Programao-TI): repositório no GitHub;
+- [Artigos EducaCiência FastCode](https://github.com/perucello/Artigos-EducaCiencia_FastCode): artigos do professor Fábio.
+
+### Professores que seguem inspirando a Relay
+
+- **Professor Fabrício (FIEC):** alto conhecimento em programação embarcada e em programação em geral; professor de propósito que apoia os ex-alunos da FIEC no grupo;
+- **Professor Fábio (Anhanguera):** professor com dinâmica própria de aula, que apoia os sonhos dos alunos e defende que aprender vale mais do que ter só o diploma.
+
+> *O futuro é de quem busca conhecimento. Vamos construir isso juntos.*
+
+### Como a Relay nasceu
+
+<table>
+  <tr>
+    <td align="center" width="140"><img src="https://avatars.githubusercontent.com/u/132908376?v=4" width="84" alt="Daniel Barbosa" /><br/><b>Daniel Barbosa</b><br/>Fundador</td>
+    <td align="center" width="140"><img src="https://avatars.githubusercontent.com/u/191714205?v=4" width="84" alt="Moon (Felipe)" /><br/><b>Moon (Felipe)</b><br/>Cofundador</td>
+    <td>O Daniel cometeu um erro e foi duramente criticado pela maioria. Em vez de se afastar, decidiu ajudar e aprender o que não sabia, ao lado de quem tem interesse de verdade em aprender ou ensinar. Ao conhecer o Moon (Felipe), os dois criaram a Relay, uma comunidade com todo tipo de conteúdo de programação.</td>
+  </tr>
+</table>
+
+Administra um grupo de programação ou tecnologia? [Entre na comunidade](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh) e fale com a gente.
 
 ## 💪 Contribuições
 
