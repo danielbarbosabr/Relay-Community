@@ -18,7 +18,7 @@
 
 <a id="sobre-a-comunidade"></a>
 
-## <img src="assets/icons/people.svg" height="24" alt="" /> Sobre a comunidade
+## <img src="https://api.iconify.design/bi:people.svg?color=%2300c2ff" height="24" alt="" /> Sobre a comunidade
 
 A **Relay** é uma comunidade de programação com grupos de Python, Web, IA, criação de apps, vagas e eventos. Um espaço para **unir programadores** de todos os níveis: aprender, ensinar, trocar experiências e construir projetos juntos.
 
@@ -31,18 +31,18 @@ Este repositório reúne as **regras de todos os grupos** e o [site da comunidad
 
 | | Tema | Descrição |
 |---|---|---|
-| <img src="assets/icons/code-slash.svg" height="20" alt="" /> | **Programação** | Python, Web, Software Engineering e muito mais |
-| <img src="assets/icons/robot.svg" height="20" alt="" /> | **Inteligência Artificial** | Agentes, modelos, automações e Machine Learning |
-| <img src="assets/icons/phone.svg" height="20" alt="" /> | **Criação de apps** | Do protótipo ao app publicado, inclusive com IA |
-| <img src="assets/icons/book.svg" height="20" alt="" /> | **Artigos e pesquisas** | Conteúdo para estudar e se aprofundar |
-| <img src="assets/icons/briefcase.svg" height="20" alt="" /> | **Carreira e vagas** | Oportunidades e dicas para evoluir na área |
-| <img src="assets/icons/calendar-event.svg" height="20" alt="" /> | **Eventos** | Encontros, palestras e lives |
-| <img src="assets/icons/lightbulb.svg" height="20" alt="" /> | **Hub de conhecimento** | Dúvidas, dicas e troca de ideias |
-| <img src="assets/icons/newspaper.svg" height="20" alt="" /> | **Novidades tech** | O que acontece no mundo da tecnologia |
+| <img src="https://api.iconify.design/bi:code-slash.svg?color=%2300c2ff" height="20" alt="" /> | **Programação** | Python, Web, Software Engineering e muito mais |
+| <img src="https://api.iconify.design/bi:robot.svg?color=%2300c2ff" height="20" alt="" /> | **Inteligência Artificial** | Agentes, modelos, automações e Machine Learning |
+| <img src="https://api.iconify.design/bi:phone.svg?color=%2300c2ff" height="20" alt="" /> | **Criação de apps** | Do protótipo ao app publicado, inclusive com IA |
+| <img src="https://api.iconify.design/bi:book.svg?color=%2300c2ff" height="20" alt="" /> | **Artigos e pesquisas** | Conteúdo para estudar e se aprofundar |
+| <img src="https://api.iconify.design/bi:briefcase.svg?color=%2300c2ff" height="20" alt="" /> | **Carreira e vagas** | Oportunidades e dicas para evoluir na área |
+| <img src="https://api.iconify.design/bi:calendar-event.svg?color=%2300c2ff" height="20" alt="" /> | **Eventos** | Encontros, palestras e lives |
+| <img src="https://api.iconify.design/bi:lightbulb.svg?color=%2300c2ff" height="20" alt="" /> | **Hub de conhecimento** | Dúvidas, dicas e troca de ideias |
+| <img src="https://api.iconify.design/bi:newspaper.svg?color=%2300c2ff" height="20" alt="" /> | **Novidades tech** | O que acontece no mundo da tecnologia |
 
 <a id="como-entrar"></a>
 
-## <img src="assets/icons/box-arrow-in-right.svg" height="24" alt="" /> Como entrar
+## <img src="https://api.iconify.design/bi:box-arrow-in-right.svg?color=%2300c2ff" height="24" alt="" /> Como entrar
 
 1. Clique em **[Entrar na comunidade](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh)**;
 2. Leia as [regras gerais](#regras-gerais);
@@ -54,9 +54,9 @@ Entre direto no grupo do seu interesse:
 
 | Grupo | Link |
 |---|---|
-| <img src="assets/icons/code-slash.svg" height="18" alt="" /> **Programação** | [Entrar no grupo](https://chat.whatsapp.com/E0lwNeGjJun1uhL0kjjoP6) |
-| <img src="assets/icons/book.svg" height="18" alt="" /> **Artigos e pesquisas** | [Entrar no grupo](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh) |
-| <img src="assets/icons/briefcase.svg" height="18" alt="" /> **Carreira e vagas** | [Entrar no grupo](https://chat.whatsapp.com/EjISc2LWrZA3JNvacC6ui7?mode=gi_t) |
+| <img src="https://api.iconify.design/bi:code-slash.svg?color=%2300c2ff" height="18" alt="" /> **Programação** | [Entrar no grupo](https://chat.whatsapp.com/E0lwNeGjJun1uhL0kjjoP6) |
+| <img src="https://api.iconify.design/bi:book.svg?color=%2300c2ff" height="18" alt="" /> **Artigos e pesquisas** | [Entrar no grupo](https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh) |
+| <img src="https://api.iconify.design/bi:briefcase.svg?color=%2300c2ff" height="18" alt="" /> **Carreira e vagas** | [Entrar no grupo](https://chat.whatsapp.com/EjISc2LWrZA3JNvacC6ui7?mode=gi_t) |
 
 <div align="center">
   <a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">
@@ -66,7 +66,7 @@ Entre direto no grupo do seu interesse:
 
 <a id="sumario"></a>
 
-## <img src="assets/icons/list-ul.svg" height="24" alt="" /> Sumário
+## <img src="https://api.iconify.design/bi:list-ul.svg?color=%2300c2ff" height="24" alt="" /> Sumário
 
 - [Sobre a comunidade](#sobre-a-comunidade)
 - [Como entrar](#como-entrar)
@@ -85,7 +85,7 @@ Entre direto no grupo do seu interesse:
 
 <a id="regras-gerais"></a>
 
-## <img src="assets/icons/journal-text.svg" height="24" alt="" /> Regras gerais
+## <img src="https://api.iconify.design/bi:journal-text.svg?color=%2300c2ff" height="24" alt="" /> Regras gerais
 
 1. **Respeito acima de tudo.** Sem ofensas, discriminação, assédio ou discurso de ódio. Divergir é normal, atacar pessoas não.
 2. **Foco em tecnologia.** Programação, IA, dados, segurança, infraestrutura, carreira e inovação. Assuntos fora do tema vão para o canal de off-topic.
@@ -102,7 +102,7 @@ Entre direto no grupo do seu interesse:
 
 <a id="permitido"></a>
 
-## <img src="assets/icons/check-circle.svg" height="24" alt="" /> Permitido
+## <img src="https://api.iconify.design/bi:check-circle.svg?color=%2300c2ff" height="24" alt="" /> Permitido
 
 - Falar sobre qualquer linguagem de programação;
 - Compartilhar conhecimento, independente da fonte;
@@ -112,7 +112,7 @@ Entre direto no grupo do seu interesse:
 
 <a id="proibido"></a>
 
-## <img src="assets/icons/slash-circle.svg" height="24" alt="" /> Proibido
+## <img src="https://api.iconify.design/bi:slash-circle.svg?color=%2300c2ff" height="24" alt="" /> Proibido
 
 - Qualquer forma de spam;
 - Pedir dinheiro, doações ou coisas semelhantes;
@@ -123,7 +123,7 @@ Entre direto no grupo do seu interesse:
 
 <a id="liberado-apenas-com-permissao"></a>
 
-## <img src="assets/icons/question-circle.svg" height="24" alt="" /> Liberado apenas com permissão
+## <img src="https://api.iconify.design/bi:question-circle.svg?color=%2300c2ff" height="24" alt="" /> Liberado apenas com permissão
 
 - Compartilhar links de grupo ou eventos;
 - Enviar propagandas ou links de afiliado;
@@ -132,7 +132,7 @@ Entre direto no grupo do seu interesse:
 
 <a id="especial-para-o-grupo-de-vagas"></a>
 
-## <img src="assets/icons/briefcase.svg" height="24" alt="" /> Especial para o grupo de vagas
+## <img src="https://api.iconify.design/bi:briefcase.svg?color=%2300c2ff" height="24" alt="" /> Especial para o grupo de vagas
 
 - Apenas divulgação de vagas para devs;
 - Sem conversas paralelas/off-topic;
@@ -140,14 +140,14 @@ Entre direto no grupo do seu interesse:
 
 <a id="uso-de-ia"></a>
 
-## <img src="assets/icons/robot.svg" height="24" alt="" /> Uso de IA
+## <img src="https://api.iconify.design/bi:robot.svg?color=%2300c2ff" height="24" alt="" /> Uso de IA
 
 - Permitido para acrescentar informação ao contexto;
 - Em conversas informais pode ser usado com menor moderação, porém respeitando as regras gerais.
 
 <a id="etiqueta-para-perguntas"></a>
 
-## <img src="assets/icons/tag.svg" height="24" alt="" /> Etiqueta para perguntas
+## <img src="https://api.iconify.design/bi:tag.svg?color=%2300c2ff" height="24" alt="" /> Etiqueta para perguntas
 
 1. Formule suas perguntas de maneira clara e objetiva;
 2. Faça uma busca prévia na internet antes de perguntar;
@@ -166,7 +166,7 @@ As dicas de etiqueta para perguntas servem como guia para formular suas pergunta
 
 <a id="penalidades"></a>
 
-## <img src="assets/icons/exclamation-triangle.svg" height="24" alt="" /> Penalidades
+## <img src="https://api.iconify.design/bi:exclamation-triangle.svg?color=%2300c2ff" height="24" alt="" /> Penalidades
 
 | Infração | Consequência |
 |---|---|
@@ -177,7 +177,7 @@ As dicas de etiqueta para perguntas servem como guia para formular suas pergunta
 
 <a id="site-da-comunidade"></a>
 
-## <img src="assets/icons/globe2.svg" height="24" alt="" /> Site da comunidade
+## <img src="https://api.iconify.design/bi:globe2.svg?color=%2300c2ff" height="24" alt="" /> Site da comunidade
 
 O repositório inclui uma landing page ([`index.html`](index.html), [`css/style.css`](css/style.css) e [`js/main.js`](js/main.js)), pronta para o **GitHub Pages**:
 
@@ -199,7 +199,7 @@ Quem opina precisa de uma conta no GitHub. Enquanto o `data-repo` não for confi
 
 <a id="dedicatoria"></a>
 
-## <img src="assets/icons/heart.svg" height="24" alt="" /> Dedicatória
+## <img src="https://api.iconify.design/bi:heart.svg?color=%2300c2ff" height="24" alt="" /> Dedicatória
 
 > Esta comunidade é dedicada ao **professor Rafinha, da FIEC**, e a todos que aprenderam com ele.
 
@@ -232,7 +232,7 @@ Administra um grupo de programação ou tecnologia? [Entre na comunidade](https:
 
 <a id="contribuicoes"></a>
 
-## <img src="assets/icons/hand-thumbs-up.svg" height="24" alt="" /> Contribuições
+## <img src="https://api.iconify.design/bi:hand-thumbs-up.svg?color=%2300c2ff" height="24" alt="" /> Contribuições
 
 Todo tipo de contribuição é bem-vinda ;)
 
@@ -242,6 +242,6 @@ Para fazer alguma correção ou implementar uma regra aprovada em uma discussão
 
 <a id="licenca"></a>
 
-## <img src="assets/icons/file-earmark-text.svg" height="24" alt="" /> Licença
+## <img src="https://api.iconify.design/bi:file-earmark-text.svg?color=%2300c2ff" height="24" alt="" /> Licença
 
 Todas as informações contidas aqui usam [Creative Commons Zero v1.0 Universal](./LICENSE) como licença.
