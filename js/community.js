@@ -1,4 +1,4 @@
-/* Opiniões + fórum via GitHub Discussions (dados em data/discussions.json) */
+/* Opiniões (categoria General) + fórum via GitHub Discussions (dados em data/discussions.json) */
 (function () {
   "use strict";
   var REPO = "danielbarbosabr/Relay-Community";   // <- repositório da Relay
@@ -23,7 +23,7 @@
     e.preventDefault(); var f = e.target;
     if (!rating) { alert("Escolha uma nota de 1 a 5."); return; }
     var role = f.role.value.trim();
-    go(newUrl("opiniões", stars(rating) + " · " + (role || "Opinião"), "Nota: " + rating + "/5\n\n" + f.text.value.trim()));
+    go(newUrl("general", stars(rating) + " · " + (role || "Opinião"), "Nota: " + rating + "/5\n\n" + f.text.value.trim()));
     if (ready) $("after").hidden = false;
   });
 
@@ -63,8 +63,14 @@
     return wrap;
   }
 
+  // contador de estrelas do repositório, exibido no botão com o design do site
+  fetch("https://api.github.com/repos/" + REPO).then(function (r) { return r.json(); }).then(function (r) {
+    if (typeof r.stargazers_count !== "number") return;
+    [].forEach.call(document.querySelectorAll("[data-star-count]"), function (e) { e.textContent = r.stargazers_count; });
+  }).catch(function () {});
+
   fetch("data/discussions.json").then(function (r) { return r.json(); }).then(function (list) {
-    var ops = list.filter(function (d) { return String(d.cat).normalize("NFD").replace(/[\u0300-\u036f]/g, "") === "opinioes"; });
+    var ops = list.filter(function (d) { return String(d.cat).normalize("NFD").replace(/[\u0300-\u036f]/g, "") === "general" && /Nota:\s*[1-5]/.test(d.body); });
     ops.forEach(function (d) { $("feed-opinioes").appendChild(opinion(d)); });
     var notes = ops.map(function (d) { var x = /Nota:\s*([1-5])/.exec(d.body); return x ? +x[1] : 0; }).filter(Boolean);
     if (notes.length) {
