@@ -1,13 +1,13 @@
 /* Opiniões + fórum via GitHub Discussions (dados em data/discussions.json) */
 (function () {
   "use strict";
-  var REPO = "SEU-USUARIO/NOME-DO-REPOSITORIO";   // <- seu repositório
+  var REPO = "danielbarbosabr/Relay-Community";   // <- repositório da Relay
   var ready = /^[\w.-]+\/[\w.-]+$/.test(REPO) && REPO.indexOf("SEU-USUARIO") === -1;
   function $(id) { return document.getElementById(id); }
   function mk(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function stars(n) { return "★★★★★".slice(0, n) + "☆☆☆☆☆".slice(0, 5 - n); }
   function newUrl(cat, title, body) {
-    return "https://github.com/" + REPO + "/discussions/new?category=" + cat + "&title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+    return "https://github.com/" + REPO + "/discussions/new?category=" + encodeURIComponent(cat) + "&title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
   }
   function go(url) { if (!ready) { alert("Configure o repositório em js/community.js primeiro."); return; } window.open(url, "_blank", "noopener"); }
   function ext(a, href) { a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer nofollow"; return a; }
@@ -23,7 +23,7 @@
     e.preventDefault(); var f = e.target;
     if (!rating) { alert("Escolha uma nota de 1 a 5."); return; }
     var role = f.role.value.trim();
-    go(newUrl("opinioes", stars(rating) + " · " + (role || "Opinião"), "Nota: " + rating + "/5\n\n" + f.text.value.trim()));
+    go(newUrl("opiniões", stars(rating) + " · " + (role || "Opinião"), "Nota: " + rating + "/5\n\n" + f.text.value.trim()));
     if (ready) $("after").hidden = false;
   });
 
@@ -64,7 +64,7 @@
   }
 
   fetch("data/discussions.json").then(function (r) { return r.json(); }).then(function (list) {
-    var ops = list.filter(function (d) { return d.cat === "opinioes"; });
+    var ops = list.filter(function (d) { return String(d.cat).normalize("NFD").replace(/[\u0300-\u036f]/g, "") === "opinioes"; });
     ops.forEach(function (d) { $("feed-opinioes").appendChild(opinion(d)); });
     var notes = ops.map(function (d) { var x = /Nota:\s*([1-5])/.exec(d.body); return x ? +x[1] : 0; }).filter(Boolean);
     if (notes.length) {
