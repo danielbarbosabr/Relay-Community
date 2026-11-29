@@ -307,3 +307,8 @@ kbd{font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 16px;
 .pc .pill{display:inline;padding:0;background:none;border:0;border-radius:0;font-size:15px;font-weight:700;color:var(--c);margin:0 0 4px;width:auto}
 .pc .pill i{display:none}
 .pc .pill{display:block}
+/* quebra de texto equilibrada */
+.sub-guia{max-width:680px;text-wrap:balance}
+.contrib p{text-wrap:pretty}
+.contrib .nb{white-space:nowrap}
+.form-star{justify-content:flex-start;margin:0 0 4px}

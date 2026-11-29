@@ -12,18 +12,10 @@
   function go(url) { if (!ready) { alert("Configure o repositório em js/community.js primeiro."); return; } window.open(url, "_blank", "noopener"); }
   function ext(a, href) { a.href = href; a.target = "_blank"; a.rel = "noopener noreferrer nofollow"; return a; }
 
-  var rating = 0, starBox = $("stars");
-  if (starBox) for (var i = 1; i <= 5; i++) (function (v) {
-    var b = mk("button", "star", "★"); b.type = "button"; b.setAttribute("aria-label", v + " de 5");
-    b.onclick = function () { rating = v; [].forEach.call(starBox.children, function (s, k) { s.classList.toggle("on", k < v); }); };
-    starBox.appendChild(b);
-  })(i);
-
   $("f-opiniao").addEventListener("submit", function (e) {
     e.preventDefault(); var f = e.target;
-    if (!rating) { alert("Escolha uma nota de 1 a 5."); return; }
     var role = f.role.value.trim();
-    go(newUrl("general", stars(rating) + " · " + (role || "Opinião"), "Nota: " + rating + "/5\n\n" + f.text.value.trim()));
+    go(newUrl("general", "Opinião · " + (role || "Visitante"), f.text.value.trim()));
     if (ready) $("after").hidden = false;
   });
 
@@ -70,7 +62,7 @@
   }).catch(function () {});
 
   fetch("data/discussions.json").then(function (r) { return r.json(); }).then(function (list) {
-    var ops = list.filter(function (d) { return String(d.cat).normalize("NFD").replace(/[\u0300-\u036f]/g, "") === "general" && /Nota:\s*[1-5]/.test(d.body); });
+    var ops = list.filter(function (d) { return String(d.cat).normalize("NFD").replace(/[\u0300-\u036f]/g, "") === "general" && (/Nota:\s*[1-5]/.test(d.body) || /^Opini[ãa]o/i.test(d.title)); });
     ops.forEach(function (d) { $("feed-opinioes").appendChild(opinion(d)); });
     var notes = ops.map(function (d) { var x = /Nota:\s*([1-5])/.exec(d.body); return x ? +x[1] : 0; }).filter(Boolean);
     if (notes.length) {
