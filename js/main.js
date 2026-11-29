@@ -63,13 +63,7 @@
     root.dataset.theme = next;
     try { localStorage.setItem("relay-theme", next); } catch (e) {}
     paint();
-    var frame = document.querySelector(".utterances-frame");
-    if (frame) {
-      frame.contentWindow.postMessage(
-        { type: "set-theme", theme: next === "light" ? "github-light" : "github-dark" },
-        "https://utteranc.es"
-      );
-    }
+    document.dispatchEvent(new Event("relay-theme"));
   });
 
   // Imagens com alternativas: tenta a próxima fonte se a atual falhar
@@ -81,23 +75,4 @@
     img.addEventListener("error", next);
     if (img.complete && img.naturalWidth === 0) next();
   });
-  // Comentários (Utterances): usa issues do repositório definido em data-repo
-  var box = document.getElementById("comments");
-  if (box) {
-    var repo = box.dataset.repo || "";
-    if (/^[\w.-]+\/[\w.-]+$/.test(repo) && repo.indexOf("SEU-USUARIO") === -1) {
-      var s = document.createElement("script");
-      s.src = "https://utteranc.es/client.js";
-      s.async = true;
-      s.crossOrigin = "anonymous";
-      s.setAttribute("repo", repo);
-      s.setAttribute("issue-term", "title");
-      s.setAttribute("label", "comentario");
-      s.setAttribute("theme", root.dataset.theme === "light" ? "github-light" : "github-dark");
-      box.appendChild(s);
-    } else {
-      var fb = document.getElementById("cfallback");
-      if (fb) fb.hidden = false;
-    }
-  }
 })();
