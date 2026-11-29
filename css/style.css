@@ -283,3 +283,27 @@ kbd{font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 16px;
 .contrib{display:flex;gap:16px;align-items:flex-start;margin-top:34px;padding:20px 22px;background:var(--card);border:1px dashed var(--line);border-radius:14px}
 .contrib>i{font-size:26px;color:var(--b2)}.contrib b{display:block;margin-bottom:2px}.contrib p{color:var(--mut);font-size:15px}.contrib a{color:var(--b2);text-decoration:underline}
 @media(max-width:640px){.etq{grid-template-columns:1fr}}
+
+/* regras unificadas */
+.etq li b{display:block;color:var(--txt);margin-bottom:2px;font-size:15px}
+.etq li{align-items:flex-start}
+.etq.rg li .rn{margin-top:1px}
+.etq.pn{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.pc{--c:var(--warn);border-top:3px solid var(--c)!important;flex-direction:row}
+.pc.l2{--c:var(--mute)}.pc.l3{--c:var(--kick)}.pc.l4{--c:var(--ban)}
+.pc:hover{border-color:var(--c)!important}
+.pc .rn{color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent)}
+.pc .pill{display:flex;width:max-content;max-width:100%;margin:6px 0 8px;white-space:normal}
+.pc .chips{margin-top:10px}
+.etq.pn{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.pc>span:last-child{min-width:0}
+.pc .pill{width:fit-content}
+@media(max-width:640px){.etq.pn{grid-template-columns:1fr}}
+.pc.l4{grid-column:1/-1}.pc.l4 .chips{flex-direction:row}
+/* penalidades no mesmo modelo da etiqueta */
+.etq.pn{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.pc{border-top:1px solid var(--line)!important;border-radius:12px}
+.pc.l4{grid-column:auto}
+.pc .pill{display:inline;padding:0;background:none;border:0;border-radius:0;font-size:15px;font-weight:700;color:var(--c);margin:0 0 4px;width:auto}
+.pc .pill i{display:none}
+.pc .pill{display:block}
