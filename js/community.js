@@ -34,12 +34,19 @@
     go(newUrl("Notícia · " + titulo, body));
   });
 
+  $("f-sugestao").addEventListener("submit", function (e) {
+    e.preventDefault(); var f = e.target;
+    var nome = f.nome.value.trim(), role = f.role.value.trim(), titulo = f.titulo.value.trim(), msg = f.msg.value.trim();
+    var body = "Nome: " + nome + "\n" + (role ? "Perfil: " + role + "\n" : "") + "\n" + msg;
+    go(newUrl("Sugestão · " + titulo, body));
+  });
+
+  var PANES = { op: ["f-opiniao", "l-op"], fo: ["f-forum", "l-fo"], su: ["f-sugestao", "l-su"] };
   var tabs = document.querySelectorAll(".seg button");
   [].forEach.call(tabs, function (t) {
     t.addEventListener("click", function () {
-      var op = t.dataset.tab === "op";
       [].forEach.call(tabs, function (b) { var on = b === t; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
-      $("f-opiniao").hidden = !op; $("l-op").hidden = !op; $("f-forum").hidden = op; $("l-fo").hidden = op;
+      Object.keys(PANES).forEach(function (k) { PANES[k].forEach(function (id) { $(id).hidden = k !== t.dataset.tab; }); });
     });
   });
 
@@ -59,13 +66,13 @@
     var ph = h("div", "ph big"); ph.appendChild(h("span", null, nome.charAt(0).toUpperCase()));
     if (d.avatar) { var im = h("img"); im.src = d.avatar; im.alt = ""; im.referrerPolicy = "no-referrer"; im.onerror = function () { im.remove(); }; ph.appendChild(im); }
     var box = h("div");
-    if (tipo === "fo") { box.appendChild(h("h3", "pname", d.titulo)); box.appendChild(h("span", "pname-sub", "por " + nome)); box.appendChild(document.createElement("br")); }
+    if (tipo !== "op") { box.appendChild(h("h3", "pname", d.titulo)); box.appendChild(h("span", "pname-sub", "por " + nome)); box.appendChild(document.createElement("br")); }
     else { box.appendChild(h("h3", "pname", nome)); if (p.nota) box.appendChild(h("div", "stars-ro", "★★★★★".slice(0, p.nota) + "☆☆☆☆☆".slice(0, 5 - p.nota))); }
     if (p.perfil) { var r = h("div", "fiec role"); r.appendChild(h("span", null, p.perfil)); box.appendChild(r); }
     if (p.texto) box.appendChild(h("p", null, p.texto));
     if (p.link) { var pl = h("p"), a = h("a", "res-link", p.link); a.href = p.link; a.target = "_blank"; a.rel = "noopener noreferrer nofollow"; pl.appendChild(a); box.appendChild(pl); }
     var meta = [new Date(d.data).toLocaleDateString("pt-BR")];
-    if (tipo === "fo") meta.push(d.respostas + (d.respostas === 1 ? " resposta" : " respostas"));
+    if (tipo !== "op") meta.push(d.respostas + (d.respostas === 1 ? " resposta" : " respostas"));
     var f = h("p"); var g = h("a", "res-link", "Ver no GitHub"); g.href = d.url; g.target = "_blank"; g.rel = "noopener noreferrer";
     var rp = h("a", "res-link", "Responder"); rp.href = d.url + "#issue-comment-box"; rp.target = "_blank"; rp.rel = "noopener noreferrer";
     f.appendChild(document.createTextNode(meta.join(" · ") + " · ")); f.appendChild(g);
@@ -86,7 +93,7 @@
     };
     im.referrerPolicy = "no-referrer"; im.src = GIF;
     var t = h("small", null, "Ainda não há nada por aqui. "), pub = h("a", null, "Publique algo agora"), a = h("a", null, "Ver no GitHub");
-    pub.href = tipo === "fo" ? "#f-forum" : "#f-opiniao";
+    pub.href = "#" + PANES[tipo][0];
     a.href = "https://github.com/" + REPO + "/issues"; a.target = "_blank"; a.rel = "noopener noreferrer";
     t.appendChild(pub); t.appendChild(document.createTextNode(" ou ")); 
     t.appendChild(a); e.appendChild(im); e.appendChild(t); return e;
@@ -106,8 +113,33 @@
     all = all.filter(function (i) { return !i.pull_request; });
     fill("op", all.filter(function (i) { return /^Opinião ·/.test(i.title); }).map(conv));
     fill("fo", all.filter(function (i) { return /^Notícia ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Notícia ·\s*/, ""); return d; }), "fo");
+    fill("su", all.filter(function (i) { return /^Sugestão ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Sugestão ·\s*/, ""); return d; }), "su");
   }).catch(function () {
-    ["op", "fo"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound(t)); });
+    ["op", "fo", "su"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound(t)); });
+  });
+
+  // ---- novidades externas: artigos recentes da comunidade brasileira no dev.to (API pública, sem chave) ----
+  function newsCard(a) {
+    var c = h("div", "card legacy"), ph = h("div", "ph big"), nome = (a.user && a.user.name) || "dev.to";
+    ph.appendChild(h("span", null, nome.charAt(0).toUpperCase()));
+    if (a.user && a.user.profile_image_90) { var im = h("img"); im.src = a.user.profile_image_90; im.alt = ""; im.referrerPolicy = "no-referrer"; im.onerror = function () { im.remove(); }; ph.appendChild(im); }
+    var box = h("div"), t = h("h3", "pname"), l = h("a", "pname", a.title);
+    l.href = a.url; l.target = "_blank"; l.rel = "noopener noreferrer"; t.appendChild(l); box.appendChild(t);
+    box.appendChild(h("span", "pname-sub", "por " + nome)); box.appendChild(document.createElement("br"));
+    var d = String(a.description || ""); if (d.length > 160) d = d.slice(0, 157).trim() + "…";
+    if (d) box.appendChild(h("p", null, d));
+    var f = h("p"), g = h("a", "res-link", "Ler no dev.to");
+    g.href = a.url; g.target = "_blank"; g.rel = "noopener noreferrer";
+    f.appendChild(document.createTextNode(new Date(a.published_at).toLocaleDateString("pt-BR") + " · ")); f.appendChild(g); box.appendChild(f);
+    c.appendChild(ph); c.appendChild(box); return c;
+  }
+  fetch("https://dev.to/api/articles?tag=braziliandevs&per_page=6").then(function (r) { return r.json(); }).then(function (list) {
+    if (!Array.isArray(list) || !list.length) throw 0;
+    var el = $("c-nw"); el.textContent = "";
+    list.forEach(function (a) { if (/^https:\/\//.test(a.url || "")) el.appendChild(newsCard(a)); });
+  }).catch(function () {
+    var el = $("c-nw"); el.textContent = "";
+    el.appendChild(empty("bi-wifi-off", "Não foi possível carregar as novidades agora."));
   });
 
   // contador de estrelas do repositório, exibido no botão com o design do site
