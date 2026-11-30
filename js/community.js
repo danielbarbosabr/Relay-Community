@@ -1,4 +1,4 @@
-/* Formulário de opiniões: abre uma nova discussão (Show and tell) no GitHub */
+/* Fórum (polls) e opiniões (show-and-tell): cada formulário abre uma nova discussão no GitHub */
 (function () {
   "use strict";
   var REPO = "danielbarbosabr/Relay-Community";   // <- repositório da Relay
@@ -20,6 +20,24 @@
   var LABELS = ["", "Ruim", "Pode melhorar", "Bom", "Muito bom", "Excelente"];
   [].forEach.call(document.querySelectorAll("#f-opiniao input[name=nota]"), function (i) {
     i.addEventListener("change", function () { $("rate-txt").textContent = i.value + " de 5 · " + LABELS[+i.value]; });
+  });
+
+
+  $("f-forum").addEventListener("submit", function (e) {
+    e.preventDefault(); var f = e.target;
+    var link = f.link.value.trim(), body = f.msg.value.trim();
+    if (link) body += "\n\nLink: " + link;
+    go(newUrl("polls", f.titulo.value.trim(), body));
+    if (ready) $("after-f").hidden = false;
+  });
+
+  var tabs = document.querySelectorAll(".seg button");
+  [].forEach.call(tabs, function (t) {
+    t.addEventListener("click", function () {
+      var op = t.dataset.tab === "op";
+      [].forEach.call(tabs, function (b) { var on = b === t; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+      $("f-opiniao").hidden = !op; $("f-forum").hidden = op;
+    });
   });
 
   // contador de estrelas do repositório, exibido no botão com o design do site

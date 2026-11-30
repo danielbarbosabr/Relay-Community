@@ -14,7 +14,7 @@
 <body>
 <nav><div class="w">
 <a class="brand" href="#top"><img src="assets/logo-transparente.svg" alt="Relay">Relay</a>
-<div class="links"><a href="#sobre">Sobre</a><a href="#regras">Regras</a><a href="#dedicatoria">Legado</a><a href="#opinioes">Opiniões</a><a href="https://github.com/danielbarbosabr/Relay-Community/discussions/new?category=polls" target="_blank" rel="noopener noreferrer">Fórum</a></div>
+<div class="links"><a href="#sobre">Sobre</a><a href="#regras">Regras</a><a href="#dedicatoria">Legado</a><a href="#forum">Fórum</a></div>
 <div class="actions"><button class="icon-btn" id="theme" type="button" aria-label="Alternar tema claro e escuro"><i class="bi bi-sun"></i></button><a class="btn p sm" href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh"><i class="bi bi-box-arrow-in-right"></i> Entrar</a></div>
 </div></nav>
 
@@ -158,26 +158,14 @@
 </div>
 </div></section>
 
-<section id="opinioes"><div class="w">
-<h2>Mural de <span>opiniões</span></h2>
-<p class="sub">Deixe sua opinião sobre o que aprendeu ou sobre o projeto.</p>
-<div class="stack" id="feed-opinioes">
-<div class="card legacy">
-<div class="ph big"><span>M</span><img src="https://media1.tenor.com/m/IVh7YxGaB_4AAAAC/nerd-emoji.gif" alt="Max" referrerpolicy="no-referrer" style="object-position:center" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='assets/max.png'}else{this.remove()}"></div>
-<div>
-<h3 class="pname">Max</h3>
-<div class="fiec role"><span>Iniciante de 15-16 anos</span></div>
-<p>“É uma ótima comunidade. Ótimos grupos. Todos aqui são gente fina.”</p>
-</div></div>
-<div class="card legacy">
-<div class="ph big"><span>M</span><img src="https://tse4.mm.bing.net/th/id/OIP.JJbWKLY6IYSIGrw3gAQs1gHaEK?r=0&amp;rs=1&amp;pid=ImgDetMain&amp;o=7&amp;rm=3" alt="Marcelo" referrerpolicy="no-referrer" onerror="this.remove()"></div>
-<div>
-<h3 class="pname">Marcelo</h3>
-<div class="fiec role"><span>Faculdade</span></div>
-<p>“Quero agradecer ao @Daniel e ao @Nicolas que me ajudaram um pouco na call de ontem, salvou na hora da prova.”</p>
-</div></div>
+<section id="forum"><div class="w">
+<h2>Fórum e <span>opiniões</span></h2>
+<p class="sub">Converse com a comunidade ou deixe sua opinião sobre o projeto. Escolha abaixo.</p>
+<div class="seg" role="tablist" aria-label="Tipo de publicação">
+<button type="button" class="on" id="tab-op" role="tab" aria-selected="true" aria-controls="f-opiniao" data-tab="op"><i class="bi bi-star"></i> Opinião</button>
+<button type="button" id="tab-fo" role="tab" aria-selected="false" aria-controls="f-forum" data-tab="fo"><i class="bi bi-chat-dots"></i> Fórum</button>
 </div>
-<form id="f-opiniao" class="form" autocomplete="off">
+<form id="f-opiniao" class="form" autocomplete="off" role="tabpanel" aria-labelledby="tab-op">
 <h3>Deixe sua avaliação</h3>
 <div class="star-row form-star"><a class="star-btn" href="https://github.com/danielbarbosabr/Relay-Community" target="_blank" rel="noopener noreferrer" aria-label="Dar uma estrela no repositório da Relay no GitHub"><span class="sb-l"><i class="bi bi-star-fill"></i> Estrela</span><span class="sb-c" data-star-count>–</span></a></div>
 <label class="fl" for="o-nome">Seu nome</label>
@@ -190,8 +178,18 @@
 <label class="fl" for="o-text">Sua opinião</label>
 <textarea id="o-text" name="text" required minlength="10" maxlength="500" rows="3" placeholder="Sua opinião sobre a Relay"></textarea>
 <button class="btn p" type="submit"><i class="bi bi-github"></i> Publicar com GitHub</button>
-<small>Você entra com sua conta do GitHub para confirmar a publicação.</small>
 <div id="after" class="after" hidden><b>Quase lá!</b> Confirme a publicação na aba do GitHub. Obrigado pela sua opinião!</div>
+</form>
+<form id="f-forum" class="form" autocomplete="off" role="tabpanel" aria-labelledby="tab-fo" hidden>
+<h3>Abra uma conversa no fórum</h3>
+<label class="fl" for="f-titulo">Título</label>
+<input id="f-titulo" name="titulo" required maxlength="80" placeholder="Sobre o que você quer falar?">
+<label class="fl" for="f-msg">Mensagem</label>
+<textarea id="f-msg" name="msg" required minlength="10" maxlength="1000" rows="4" placeholder="Explique sua dúvida, ideia ou assunto"></textarea>
+<label class="fl" for="f-link">Anexar link (opcional)</label>
+<input id="f-link" name="link" type="url" pattern="https://.+" maxlength="300" placeholder="https://...">
+<button class="btn p" type="submit"><i class="bi bi-github"></i> Publicar com GitHub</button>
+<div id="after-f" class="after" hidden><b>Quase lá!</b> Confirme a publicação na aba do GitHub. Obrigado por participar!</div>
 </form>
 </div></section>
 
@@ -199,7 +197,7 @@
 <div class="w">
 <div class="fgrid">
 <div><a class="brand" href="#top"><img src="assets/logo-transparente.svg" alt="Relay">Relay</a><p>Comunidade de programação para aprender, ensinar e crescer juntos.</p></div>
-<div><h4>Comunidade</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">Como entrar</a><a href="#sobre">Sobre</a><a href="#historia">Nossa história</a><a href="#missao">Missão, visão e valores</a><a href="#dedicatoria">Dedicatória</a><a href="#opinioes">Opiniões</a><a href="https://github.com/danielbarbosabr/Relay-Community/discussions/new?category=polls" target="_blank" rel="noopener noreferrer">Fórum</a></div>
+<div><h4>Comunidade</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">Como entrar</a><a href="#sobre">Sobre</a><a href="#historia">Nossa história</a><a href="#missao">Missão, visão e valores</a><a href="#dedicatoria">Dedicatória</a><a href="#forum">Fórum</a></div>
 <div><h4>Canais</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh"><i class="bi bi-whatsapp"></i> WhatsApp</a><a href="https://disboard.org/pt-br/server/1065813783437643837" target="_blank" rel="noopener noreferrer"><i class="bi bi-discord"></i> Discord</a><a href="https://www.linkedin.com/in/daniel-barbosa-4181b4266" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a></div>
 <div><h4>Regras</h4><a href="#regras">Guia rápido</a><a href="#etiqueta">Etiqueta para perguntas</a><a href="#penalidades">Penalidades</a><a href="https://creativecommons.org/publicdomain/zero/1.0/">Licença CC0</a></div>
 </div>

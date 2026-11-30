@@ -242,7 +242,7 @@ kbd{font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 16px;
 .stack .thread .reply .ph.big{width:56px;height:56px;font-size:22px}
 .form{max-width:none;width:100%}
 
-#opinioes h2{margin-bottom:6px}
+#forum h2{margin-bottom:6px}
 .avg{font-size:20px;margin:0 0 14px;min-height:0}
 .avg:empty{display:none}
 /* aparência do botão enquanto o GitHub Buttons carrega (ou se estiver bloqueado) */
@@ -326,3 +326,12 @@ kbd{font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 16px;
 .rate-txt{font-size:13px;color:var(--mut)}
 .stack .pname-sub{display:inline-block;font-size:13px;color:var(--mut);text-decoration:none;margin:-2px 0 8px}
 @media(prefers-reduced-motion:reduce){.rate-stars label{transition:none}}
+
+/* Seletor Opinião / Fórum */
+.seg{display:flex;gap:6px;max-width:560px;margin:0 auto 16px;padding:5px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.seg button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border:0;border-radius:10px;background:transparent;color:var(--mut);font:inherit;font-weight:600;cursor:pointer;transition:.2s}
+.seg button:hover{color:var(--txt)}
+.seg button.on{background:var(--b1);color:#fff}
+.seg button:focus-visible{outline:2px solid var(--b2);outline-offset:2px}
+.form[hidden]{display:none}
+.form input[type=url]:invalid:not(:placeholder-shown){border-color:#e5484d}
