@@ -67,7 +67,9 @@
     var meta = [new Date(d.data).toLocaleDateString("pt-BR")];
     if (tipo === "fo") meta.push(d.respostas + (d.respostas === 1 ? " resposta" : " respostas"));
     var f = h("p"); var g = h("a", "res-link", "Ver no GitHub"); g.href = d.url; g.target = "_blank"; g.rel = "noopener noreferrer";
-    f.appendChild(document.createTextNode(meta.join(" · ") + " · ")); f.appendChild(g); box.appendChild(f);
+    var rp = h("a", "res-link", "Responder"); rp.href = d.url + "#issue-comment-box"; rp.target = "_blank"; rp.rel = "noopener noreferrer";
+    f.appendChild(document.createTextNode(meta.join(" · ") + " · ")); f.appendChild(g);
+    f.appendChild(document.createTextNode(" · ")); f.appendChild(rp); box.appendChild(f);
     c.appendChild(ph); c.appendChild(box); return c;
   }
   function empty(icon, txt) { var e = h("div", "empty"); e.appendChild(h("i", "bi " + icon)); e.appendChild(h("span", null, txt)); return e; }
