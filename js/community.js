@@ -73,7 +73,7 @@
     c.appendChild(ph); c.appendChild(box); return c;
   }
   function empty(icon, txt) { var e = h("div", "empty"); e.appendChild(h("i", "bi " + icon)); e.appendChild(h("span", null, txt)); return e; }
-  var GIF = "https://www.spriters-resource.com/media/asset_icons/67/70521.gif?updated=1755473880";
+  var GIF = "https://media1.tenor.com/m/2JxwTePtTgYAAAAC/eggman.gif";
   // nada encontrado / erro: imagem + legenda pequena + link para o GitHub
   function notFound() {
     var e = h("div", "empty nf");
