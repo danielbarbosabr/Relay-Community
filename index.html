@@ -14,7 +14,7 @@
 <body>
 <nav><div class="w">
 <a class="brand" href="#top"><img src="assets/logo-transparente.svg" alt="Relay">Relay</a>
-<div class="links"><a href="#sobre">Sobre</a><a href="#regras">Regras</a><a href="#dedicatoria">Legado</a><a href="#forum">Comunidade</a></div>
+<div class="links"><a href="#sobre">Sobre</a><a href="#regras">Regras</a><a href="#dedicatoria">Legado</a><a href="#forum">Fórum</a></div>
 <div class="actions"><button class="icon-btn" id="theme" type="button" aria-label="Alternar tema claro e escuro"><i class="bi bi-sun"></i></button><a class="btn p sm" href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh"><i class="bi bi-box-arrow-in-right"></i> Entrar</a></div>
 </div></nav>
 
@@ -159,11 +159,11 @@
 </div></section>
 
 <section id="forum"><div class="w">
-<h2><span>Comunidade</span></h2>
-<p class="sub">Converse com a galera, tire dúvidas ou deixe sua opinião sobre a Relay.<br>Escolha abaixo.</p>
+<h2><span>Fórum</span></h2>
+<p class="sub">Deixe sua opinião sobre a Relay ou compartilhe notícias com a comunidade.<br>Escolha abaixo.</p>
 <div class="seg" role="tablist" aria-label="Tipo de publicação">
-<button type="button" class="on" id="tab-op" role="tab" aria-selected="true" aria-controls="f-opiniao" data-tab="op"><i class="bi bi-star"></i> Opinião</button>
-<button type="button" id="tab-fo" role="tab" aria-selected="false" aria-controls="f-forum" data-tab="fo"><i class="bi bi-chat-dots"></i> Fórum</button>
+<button type="button" class="on" id="tab-op" role="tab" aria-selected="true" aria-controls="f-opiniao" data-tab="op"><i class="bi bi-star"></i> Opiniões</button>
+<button type="button" id="tab-fo" role="tab" aria-selected="false" aria-controls="f-forum" data-tab="fo"><i class="bi bi-newspaper"></i> Notícias</button>
 </div>
 <form id="f-opiniao" class="form" autocomplete="off" role="tabpanel" aria-labelledby="tab-op">
 <h3>Deixe sua avaliação</h3>
@@ -183,28 +183,28 @@
 <div id="l-op" class="lista"><h3 class="h3">Opiniões da <span>comunidade</span> <small class="cnt" id="n-op"></small></h3>
 <div class="stack feed" id="c-op" aria-live="polite"><div class="empty"><i class="bi bi-hourglass-split"></i><span>Carregando opiniões…</span></div></div></div>
 <form id="f-forum" class="form" autocomplete="off" role="tabpanel" aria-labelledby="tab-fo" hidden>
-<h3>Abra uma conversa no fórum</h3>
+<h3>Compartilhe uma notícia</h3>
 <label class="fl" for="f-nome">Seu nome</label>
 <input id="f-nome" name="nome" required maxlength="40" placeholder="Como quer ser chamado?">
 <label class="fl" for="f-role">Quem é você?</label>
 <input id="f-role" name="role" maxlength="40" placeholder="Ex.: Iniciante, Faculdade">
 <label class="fl" for="f-titulo">Título</label>
-<input id="f-titulo" name="titulo" required maxlength="80" placeholder="Sobre o que você quer falar?">
+<input id="f-titulo" name="titulo" required maxlength="80" placeholder="Qual é a notícia?">
 <label class="fl" for="f-msg">Mensagem</label>
-<textarea id="f-msg" name="msg" required minlength="10" maxlength="1000" rows="4" placeholder="Explique sua dúvida, ideia ou assunto"></textarea>
-<label class="fl" for="f-link">Anexar link (opcional)</label>
+<textarea id="f-msg" name="msg" required minlength="10" maxlength="1000" rows="4" placeholder="Conte um pouco sobre a notícia"></textarea>
+<label class="fl" for="f-link">Link da notícia (opcional)</label>
 <input id="f-link" name="link" type="url" pattern="https://.+" maxlength="300" placeholder="https://...">
 <button class="btn p" type="submit"><i class="bi bi-github"></i> Publicar com GitHub</button>
 </form>
-<div id="l-fo" class="lista" hidden><h3 class="h3">Conversas do <span>fórum</span> <small class="cnt" id="n-fo"></small></h3>
-<div class="stack feed" id="c-fo" aria-live="polite"><div class="empty"><i class="bi bi-hourglass-split"></i><span>Carregando conversas…</span></div></div></div>
+<div id="l-fo" class="lista" hidden><h3 class="h3">Notícias da <span>comunidade</span> <small class="cnt" id="n-fo"></small></h3>
+<div class="stack feed" id="c-fo" aria-live="polite"><div class="empty"><i class="bi bi-hourglass-split"></i><span>Carregando notícias…</span></div></div></div>
 </div></section>
 
 <footer>
 <div class="w">
 <div class="fgrid">
 <div><a class="brand" href="#top"><img src="assets/logo-transparente.svg" alt="Relay">Relay</a><p>Comunidade de programação para aprender, ensinar e crescer juntos.</p></div>
-<div><h4>Comunidade</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">Como entrar</a><a href="#sobre">Sobre</a><a href="#historia">Nossa história</a><a href="#missao">Missão, visão e valores</a><a href="#dedicatoria">Dedicatória</a><a href="#forum">Comunidade</a></div>
+<div><h4>Comunidade</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">Como entrar</a><a href="#sobre">Sobre</a><a href="#historia">Nossa história</a><a href="#missao">Missão, visão e valores</a><a href="#dedicatoria">Dedicatória</a><a href="#forum">Fórum</a></div>
 <div><h4>Canais</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh"><i class="bi bi-whatsapp"></i> WhatsApp</a><a href="https://disboard.org/pt-br/server/1065813783437643837" target="_blank" rel="noopener noreferrer"><i class="bi bi-discord"></i> Discord</a><a href="https://www.linkedin.com/in/daniel-barbosa-4181b4266" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a></div>
 <div><h4>Regras</h4><a href="#regras">Guia rápido</a><a href="#etiqueta">Etiqueta para perguntas</a><a href="#penalidades">Penalidades</a><a href="https://creativecommons.org/publicdomain/zero/1.0/">Licença CC0</a></div>
 </div>

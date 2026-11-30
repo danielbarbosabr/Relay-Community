@@ -1,4 +1,4 @@
-/* Fórum e opiniões: cada formulário abre uma nova Issue no GitHub; a lista é lida direto da API pública, sem token e sem arquivos */
+/* Fórum (opiniões e notícias): cada formulário abre uma nova Issue no GitHub; a lista é lida direto da API pública, sem token e sem arquivos */
 (function () {
   "use strict";
   var REPO = "danielbarbosabr/Relay-Community";   // <- repositório da Relay
@@ -31,7 +31,7 @@
     // mesma estrutura da opinião: Nome / Perfil no topo, depois a mensagem
     var body = "Nome: " + nome + "\n" + (role ? "Perfil: " + role + "\n" : "") + "\n" + msg;
     if (link) body += "\n\nLink: " + link;
-    go(newUrl("Fórum · " + titulo, body));
+    go(newUrl("Notícia · " + titulo, body));
   });
 
   var tabs = document.querySelectorAll(".seg button");
@@ -77,10 +77,14 @@
   // nada encontrado / erro: imagem + legenda pequena + link para o GitHub
   function notFound() {
     var e = h("div", "empty nf");
-    var im = h("img", "nf-img"); im.alt = ""; im.width = 111; im.referrerPolicy = "no-referrer";
-    // se o link do GIF não carregar, mostra um ícone no lugar
-    im.onerror = function () { var ic = h("i", "bi bi-emoji-neutral"); ic.style.fontSize = "48px"; ic.style.color = "var(--b2)"; im.replaceWith(ic); };
-    im.src = GIF;
+    var im = h("img", "nf-img"), tries = 0; im.alt = ""; im.width = 111;
+    // usa só o link do GIF: 1ª tentativa sem referrer, 2ª normal; se ambas falharem, some sem ícone no lugar
+    im.onerror = function () {
+      tries++;
+      if (tries === 1) { im.referrerPolicy = "origin"; im.src = GIF; }
+      else { im.remove(); }
+    };
+    im.referrerPolicy = "no-referrer"; im.src = GIF;
     var t = h("small", null, "Não foi possível localizar nada por aqui. "), a = h("a", null, "Ver no GitHub");
     a.href = "https://github.com/" + REPO + "/issues"; a.target = "_blank"; a.rel = "noopener noreferrer";
     t.appendChild(a); e.appendChild(im); e.appendChild(t); return e;
@@ -99,7 +103,7 @@
     if (!Array.isArray(all)) throw 0;
     all = all.filter(function (i) { return !i.pull_request; });
     fill("op", all.filter(function (i) { return /^Opinião ·/.test(i.title); }).map(conv));
-    fill("fo", all.filter(function (i) { return /^Fórum ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Fórum ·\s*/, ""); return d; }), "fo");
+    fill("fo", all.filter(function (i) { return /^Notícia ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Notícia ·\s*/, ""); return d; }), "fo");
   }).catch(function () {
     ["op", "fo"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound()); });
   });
