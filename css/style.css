@@ -335,3 +335,10 @@ kbd{font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 16px;
 .seg button:focus-visible{outline:2px solid var(--b2);outline-offset:2px}
 .form[hidden]{display:none}
 .form input[type=url]:invalid:not(:placeholder-shown){border-color:#e5484d}
+
+/* Listas de opiniões e fórum, separadas por título como no Guia rápido */
+.lista[hidden]{display:none}
+.lista .h3{margin-top:28px}
+.lista .cnt{font-size:.6em;color:var(--mut);font-weight:600}
+.empty{display:flex;flex-direction:column;align-items:center;gap:8px;padding:28px 18px;text-align:center;color:var(--mut);background:var(--card);border:1px dashed var(--line);border-radius:14px}
+.empty i{font-size:26px;color:var(--b2)}

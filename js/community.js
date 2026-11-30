@@ -70,9 +70,11 @@
     f.appendChild(document.createTextNode(meta.join(" · ") + " · ")); f.appendChild(g); box.appendChild(f);
     c.appendChild(ph); c.appendChild(box); return c;
   }
-  function fill(el, list, tipo) {
-    el.textContent = "";
-    if (!list.length) { el.appendChild(h("div", "after", tipo === "op" ? "Ainda não há opiniões. Seja o primeiro a publicar!" : "Ainda não há conversas. Abra a primeira!")); return; }
+  function empty(icon, txt) { var e = h("div", "empty"); e.appendChild(h("i", "bi " + icon)); e.appendChild(h("span", null, txt)); return e; }
+  function fill(tipo, list) {
+    var el = $("c-" + tipo); el.textContent = "";
+    $("n-" + tipo).textContent = list.length ? "(" + list.length + ")" : "";
+    if (!list.length) { el.appendChild(empty(tipo === "op" ? "bi-star" : "bi-chat-dots", tipo === "op" ? "Ainda não há opiniões. Seja o primeiro a publicar!" : "Ainda não há conversas. Abra a primeira!")); return; }
     list.forEach(function (d) { el.appendChild(card(d, tipo)); });
   }
   function conv(i) {
@@ -82,12 +84,10 @@
   fetch("https://api.github.com/repos/" + REPO + "/issues?state=open&per_page=100").then(function (r) { return r.json(); }).then(function (all) {
     if (!Array.isArray(all)) throw 0;
     all = all.filter(function (i) { return !i.pull_request; });
-    fill($("l-op"), all.filter(function (i) { return /^Opinião ·/.test(i.title); }).map(conv), "op");
-    fill($("l-fo"), all.filter(function (i) { return /^Fórum ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Fórum ·\s*/, ""); return d; }), "fo");
+    fill("op", all.filter(function (i) { return /^Opinião ·/.test(i.title); }).map(conv));
+    fill("fo", all.filter(function (i) { return /^Fórum ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Fórum ·\s*/, ""); return d; }), "fo");
   }).catch(function () {
-    $("l-op").textContent = ""; $("l-fo").textContent = "";
-    $("l-op").appendChild(h("div", "after", "Não foi possível carregar as opiniões agora."));
-    $("l-fo").appendChild(h("div", "after", "Não foi possível carregar as conversas agora."));
+    ["op", "fo"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(empty("bi-wifi-off", "Não foi possível carregar agora. Tente novamente em instantes.")); });
   });
 
   // contador de estrelas do repositório, exibido no botão com o design do site
