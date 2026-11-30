@@ -108,14 +108,28 @@
     return { titulo: i.title, corpo: i.body, data: i.created_at, url: i.html_url, respostas: i.comments,
              autor: i.user ? i.user.login : "", avatar: i.user ? i.user.avatar_url : "" };
   }
+  // notícias da comunidade (Issues) + novidades de programação (dev.to) na MESMA lista
+  var NEWS = { comm: null, tech: null };
+  function renderNews() {
+    if (NEWS.comm === null && NEWS.tech === null) return;
+    var el = $("c-fo"), comm = NEWS.comm || [], tech = NEWS.tech || [];
+    el.textContent = "";
+    $("n-fo").textContent = comm.length + tech.length ? "(" + (comm.length + tech.length) + ")" : "";
+    comm.forEach(function (d) { el.appendChild(card(d, "fo")); });
+    tech.forEach(function (a) { el.appendChild(newsCard(a)); });
+    if (NEWS.comm !== null && NEWS.tech !== null && !comm.length && !tech.length) el.appendChild(notFound("fo"));
+  }
+
   fetch("https://api.github.com/repos/" + REPO + "/issues?state=open&per_page=100").then(function (r) { return r.json(); }).then(function (all) {
     if (!Array.isArray(all)) throw 0;
     all = all.filter(function (i) { return !i.pull_request; });
     fill("op", all.filter(function (i) { return /^Opinião ·/.test(i.title); }).map(conv));
-    fill("fo", all.filter(function (i) { return /^Notícia ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Notícia ·\s*/, ""); return d; }), "fo");
+    NEWS.comm = all.filter(function (i) { return /^Notícia ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Notícia ·\s*/, ""); return d; });
+    renderNews();
     fill("su", all.filter(function (i) { return /^Sugestão ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Sugestão ·\s*/, ""); return d; }), "su");
   }).catch(function () {
-    ["op", "fo", "su"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound(t)); });
+    NEWS.comm = []; renderNews();
+    ["op", "su"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound(t)); });
   });
 
   // ---- novidades externas: artigos recentes da comunidade brasileira no dev.to (API pública, sem chave) ----
@@ -134,13 +148,10 @@
     c.appendChild(ph); c.appendChild(box); return c;
   }
   fetch("https://dev.to/api/articles?tag=braziliandevs&per_page=6").then(function (r) { return r.json(); }).then(function (list) {
-    if (!Array.isArray(list) || !list.length) throw 0;
-    var el = $("c-nw"); el.textContent = "";
-    list.forEach(function (a) { if (/^https:\/\//.test(a.url || "")) el.appendChild(newsCard(a)); });
-  }).catch(function () {
-    var el = $("c-nw"); el.textContent = "";
-    el.appendChild(empty("bi-wifi-off", "Não foi possível carregar as novidades agora."));
-  });
+    if (!Array.isArray(list)) throw 0;
+    NEWS.tech = list.filter(function (a) { return /^https:\/\//.test(a.url || ""); });
+    renderNews();
+  }).catch(function () { NEWS.tech = []; renderNews(); });
 
   // contador de estrelas do repositório, exibido no botão com o design do site
   fetch("https://api.github.com/repos/" + REPO).then(function (r) { return r.json(); }).then(function (r) {
