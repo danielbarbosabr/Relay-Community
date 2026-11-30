@@ -168,13 +168,13 @@
 <form id="f-opiniao" class="form" autocomplete="off" role="tabpanel" aria-labelledby="tab-op">
 <h3>Deixe sua avaliação</h3>
 <div class="star-row form-star"><a class="star-btn" href="https://github.com/danielbarbosabr/Relay-Community" target="_blank" rel="noopener noreferrer" aria-label="Dar uma estrela no repositório da Relay no GitHub"><span class="sb-l"><i class="bi bi-star-fill"></i> Estrela</span><span class="sb-c" data-star-count>–</span></a></div>
+<fieldset class="rate" aria-label="Sua nota de 1 a 5 estrelas"><legend class="fl">Sua nota</legend>
+<div class="rate-stars"><input type="radio" name="nota" id="n5" value="5" required><label for="n5" title="5 estrelas" aria-label="5 estrelas">★</label><input type="radio" name="nota" id="n4" value="4"><label for="n4" title="4 estrelas" aria-label="4 estrelas">★</label><input type="radio" name="nota" id="n3" value="3"><label for="n3" title="3 estrelas" aria-label="3 estrelas">★</label><input type="radio" name="nota" id="n2" value="2"><label for="n2" title="2 estrelas" aria-label="2 estrelas">★</label><input type="radio" name="nota" id="n1" value="1"><label for="n1" title="1 estrela" aria-label="1 estrela">★</label></div>
+<span class="rate-txt" id="rate-txt" aria-live="polite">Toque nas estrelas para avaliar</span></fieldset>
 <label class="fl" for="o-nome">Seu nome</label>
 <input id="o-nome" name="nome" required maxlength="40" placeholder="Como quer ser chamado?">
 <label class="fl" for="o-role">Quem é você?</label>
 <input id="o-role" name="role" maxlength="40" placeholder="Ex.: Iniciante, Faculdade">
-<fieldset class="rate" aria-label="Sua nota de 1 a 5 estrelas"><legend class="fl">Sua nota</legend>
-<div class="rate-stars"><input type="radio" name="nota" id="n5" value="5" required><label for="n5" title="5 estrelas" aria-label="5 estrelas">★</label><input type="radio" name="nota" id="n4" value="4"><label for="n4" title="4 estrelas" aria-label="4 estrelas">★</label><input type="radio" name="nota" id="n3" value="3"><label for="n3" title="3 estrelas" aria-label="3 estrelas">★</label><input type="radio" name="nota" id="n2" value="2"><label for="n2" title="2 estrelas" aria-label="2 estrelas">★</label><input type="radio" name="nota" id="n1" value="1"><label for="n1" title="1 estrela" aria-label="1 estrela">★</label></div>
-<span class="rate-txt" id="rate-txt" aria-live="polite">Toque nas estrelas para avaliar</span></fieldset>
 <label class="fl" for="o-text">Sua opinião</label>
 <textarea id="o-text" name="text" required minlength="10" maxlength="500" rows="3" placeholder="Sua opinião sobre a Relay"></textarea>
 <button class="btn p" type="submit"><i class="bi bi-github"></i> Publicar com GitHub</button>
