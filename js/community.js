@@ -73,9 +73,9 @@
     c.appendChild(ph); c.appendChild(box); return c;
   }
   function empty(icon, txt) { var e = h("div", "empty"); e.appendChild(h("i", "bi " + icon)); e.appendChild(h("span", null, txt)); return e; }
-  var GIF = "https://media1.tenor.com/m/2JxwTePtTgYAAAAC/eggman.gif";
+  var GIF = "https://i.gifer.com/origin/e9/e9fa60adb1a26b3dfbb5bffdbcb6930f_w200.gif";
   // nada encontrado / erro: imagem + legenda pequena + link para o GitHub
-  function notFound() {
+  function notFound(tipo) {
     var e = h("div", "empty nf");
     var im = h("img", "nf-img"), tries = 0; im.alt = ""; im.width = 111;
     // usa só o link do GIF: 1ª tentativa sem referrer, 2ª normal; se ambas falharem, some sem ícone no lugar
@@ -85,14 +85,16 @@
       else { im.remove(); }
     };
     im.referrerPolicy = "no-referrer"; im.src = GIF;
-    var t = h("small", null, "Não foi possível localizar nada por aqui. "), a = h("a", null, "Ver no GitHub");
+    var t = h("small", null, "Ainda não há nada por aqui. "), pub = h("a", null, "Publique algo agora"), a = h("a", null, "Ver no GitHub");
+    pub.href = tipo === "fo" ? "#f-forum" : "#f-opiniao";
     a.href = "https://github.com/" + REPO + "/issues"; a.target = "_blank"; a.rel = "noopener noreferrer";
+    t.appendChild(pub); t.appendChild(document.createTextNode(" ou ")); 
     t.appendChild(a); e.appendChild(im); e.appendChild(t); return e;
   }
   function fill(tipo, list) {
     var el = $("c-" + tipo); el.textContent = "";
     $("n-" + tipo).textContent = list.length ? "(" + list.length + ")" : "";
-    if (!list.length) { el.appendChild(notFound()); return; }
+    if (!list.length) { el.appendChild(notFound(tipo)); return; }
     list.forEach(function (d) { el.appendChild(card(d, tipo)); });
   }
   function conv(i) {
@@ -105,7 +107,7 @@
     fill("op", all.filter(function (i) { return /^Opinião ·/.test(i.title); }).map(conv));
     fill("fo", all.filter(function (i) { return /^Notícia ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Notícia ·\s*/, ""); return d; }), "fo");
   }).catch(function () {
-    ["op", "fo"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound()); });
+    ["op", "fo"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound(t)); });
   });
 
   // contador de estrelas do repositório, exibido no botão com o design do site
