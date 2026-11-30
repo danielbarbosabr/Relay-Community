@@ -71,10 +71,19 @@
     c.appendChild(ph); c.appendChild(box); return c;
   }
   function empty(icon, txt) { var e = h("div", "empty"); e.appendChild(h("i", "bi " + icon)); e.appendChild(h("span", null, txt)); return e; }
+  var GIF = "https://www.spriters-resource.com/media/asset_icons/67/70521.gif?updated=1755473880";
+  // nada encontrado / erro: imagem + legenda pequena + link para o GitHub
+  function notFound() {
+    var e = h("div", "empty nf");
+    var im = h("img", "nf-img"); im.src = GIF; im.alt = ""; im.width = 111; im.referrerPolicy = "no-referrer"; im.onerror = function () { im.remove(); };
+    var t = h("small", null, "Não foi possível localizar nada por aqui. "), a = h("a", null, "Ver no GitHub");
+    a.href = "https://github.com/" + REPO + "/issues"; a.target = "_blank"; a.rel = "noopener noreferrer";
+    t.appendChild(a); e.appendChild(im); e.appendChild(t); return e;
+  }
   function fill(tipo, list) {
     var el = $("c-" + tipo); el.textContent = "";
     $("n-" + tipo).textContent = list.length ? "(" + list.length + ")" : "";
-    if (!list.length) { el.appendChild(empty(tipo === "op" ? "bi-star" : "bi-chat-dots", tipo === "op" ? "Ainda não há opiniões. Seja o primeiro a publicar!" : "Ainda não há conversas. Abra a primeira!")); return; }
+    if (!list.length) { el.appendChild(notFound()); return; }
     list.forEach(function (d) { el.appendChild(card(d, tipo)); });
   }
   function conv(i) {
@@ -87,7 +96,7 @@
     fill("op", all.filter(function (i) { return /^Opinião ·/.test(i.title); }).map(conv));
     fill("fo", all.filter(function (i) { return /^Fórum ·/.test(i.title); }).map(function (i) { var d = conv(i); d.titulo = d.titulo.replace(/^Fórum ·\s*/, ""); return d; }), "fo");
   }).catch(function () {
-    ["op", "fo"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(empty("bi-wifi-off", "Não foi possível carregar agora. Tente novamente em instantes.")); });
+    ["op", "fo"].forEach(function (t) { var el = $("c-" + t); el.textContent = ""; $("n-" + t).textContent = ""; el.appendChild(notFound()); });
   });
 
   // contador de estrelas do repositório, exibido no botão com o design do site
