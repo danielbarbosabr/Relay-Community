@@ -14,7 +14,7 @@
 <body>
 <nav><div class="w">
 <a class="brand" href="#top"><img src="assets/logo-transparente.svg" alt="Relay">Relay</a>
-<div class="links"><a href="#sobre">Sobre</a><a href="#regras">Regras</a><a href="#dedicatoria">Legado</a><a href="#opinioes">Opiniões</a><a href="https://github.com/danielbarbosabr/Relay-Community/discussions/new?category=ideas" target="_blank" rel="noopener noreferrer">Fórum</a></div>
+<div class="links"><a href="#sobre">Sobre</a><a href="#regras">Regras</a><a href="#dedicatoria">Legado</a><a href="#opinioes">Opiniões</a><a href="https://github.com/danielbarbosabr/Relay-Community/discussions/new?category=polls" target="_blank" rel="noopener noreferrer">Fórum</a></div>
 <div class="actions"><button class="icon-btn" id="theme" type="button" aria-label="Alternar tema claro e escuro"><i class="bi bi-sun"></i></button><a class="btn p sm" href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh"><i class="bi bi-box-arrow-in-right"></i> Entrar</a></div>
 </div></nav>
 
@@ -84,6 +84,8 @@
 <p>Com o crescimento da comunidade, o <b>Vinicius</b> passou a ser o responsável pelo <b>grupo de Python</b>, um dos grupos de programação da Relay.</p>
 <a class="card person" href="https://github.com/lorrandesenvolvedor" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Lorran no GitHub"><div class="ph"><span>L</span><img src="https://avatars.githubusercontent.com/u/273657290?v=4" alt="Lorran" onerror="this.remove()"></div><b>Lorran</b><p>Dono do grupo de Linux</p></a>
 <p>O <b>Lorran</b> é o dono do <b>grupo de Linux</b> e ajuda a manter a Relay ativa. Ele também ajuda com <b>pentests de sites</b> e com tudo relacionado ao <b>mundo Linux</b>.</p>
+<a class="card person" href="https://github.com/Kirahdh" target="_blank" rel="noopener noreferrer" aria-label="Perfil de SHADOWROOT (Kirahdh) no GitHub"><div class="ph"><span>S</span><img src="https://avatars.githubusercontent.com/u/172175432?v=4" alt="SHADOWROOT (Kirahdh)" onerror="this.remove()"></div><b>SHADOWROOT (Kirahdh)</b><p>Dono do grupo de Machine Learning</p></a>
+<p>O <b>Kirahdh</b> é o dono do <b>grupo de Machine Learning</b> e cuida de tudo o que envolve <b>IA e aprendizado de máquina</b> dentro da Relay.</p>
 </div>
 </div></section>
 
@@ -158,7 +160,6 @@
 
 <section id="opinioes"><div class="w">
 <h2>Mural de <span>opiniões</span></h2>
-<div class="rate-row"><div id="avg" class="avg"></div></div>
 <p class="sub">Deixe sua opinião sobre o que aprendeu ou sobre o projeto.</p>
 <div class="stack" id="feed-opinioes">
 <div class="card legacy">
@@ -179,8 +180,15 @@
 <form id="f-opiniao" class="form" autocomplete="off">
 <h3>Deixe sua avaliação</h3>
 <div class="star-row form-star"><a class="star-btn" href="https://github.com/danielbarbosabr/Relay-Community" target="_blank" rel="noopener noreferrer" aria-label="Dar uma estrela no repositório da Relay no GitHub"><span class="sb-l"><i class="bi bi-star-fill"></i> Estrela</span><span class="sb-c" data-star-count>–</span></a></div>
-<input name="role" maxlength="40" placeholder="Quem é você? (ex.: Iniciante, Faculdade)">
-<textarea name="text" required minlength="10" maxlength="500" rows="3" placeholder="Sua opinião sobre a Relay"></textarea>
+<label class="fl" for="o-nome">Seu nome</label>
+<input id="o-nome" name="nome" required maxlength="40" placeholder="Como quer ser chamado?">
+<label class="fl" for="o-role">Quem é você?</label>
+<input id="o-role" name="role" maxlength="40" placeholder="Ex.: Iniciante, Faculdade">
+<fieldset class="rate" aria-label="Sua nota de 1 a 5 estrelas"><legend class="fl">Sua nota</legend>
+<div class="rate-stars"><input type="radio" name="nota" id="n5" value="5" required><label for="n5" title="5 estrelas" aria-label="5 estrelas">★</label><input type="radio" name="nota" id="n4" value="4"><label for="n4" title="4 estrelas" aria-label="4 estrelas">★</label><input type="radio" name="nota" id="n3" value="3"><label for="n3" title="3 estrelas" aria-label="3 estrelas">★</label><input type="radio" name="nota" id="n2" value="2"><label for="n2" title="2 estrelas" aria-label="2 estrelas">★</label><input type="radio" name="nota" id="n1" value="1"><label for="n1" title="1 estrela" aria-label="1 estrela">★</label></div>
+<span class="rate-txt" id="rate-txt" aria-live="polite">Toque nas estrelas para avaliar</span></fieldset>
+<label class="fl" for="o-text">Sua opinião</label>
+<textarea id="o-text" name="text" required minlength="10" maxlength="500" rows="3" placeholder="Sua opinião sobre a Relay"></textarea>
 <button class="btn p" type="submit"><i class="bi bi-github"></i> Publicar com GitHub</button>
 <small>Você entra com sua conta do GitHub para confirmar a publicação.</small>
 <div id="after" class="after" hidden><b>Quase lá!</b> Confirme a publicação na aba do GitHub. Obrigado pela sua opinião!</div>
@@ -191,7 +199,7 @@
 <div class="w">
 <div class="fgrid">
 <div><a class="brand" href="#top"><img src="assets/logo-transparente.svg" alt="Relay">Relay</a><p>Comunidade de programação para aprender, ensinar e crescer juntos.</p></div>
-<div><h4>Comunidade</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">Como entrar</a><a href="#sobre">Sobre</a><a href="#historia">Nossa história</a><a href="#missao">Missão, visão e valores</a><a href="#dedicatoria">Dedicatória</a><a href="#opinioes">Opiniões</a><a href="https://github.com/danielbarbosabr/Relay-Community/discussions/new?category=ideas" target="_blank" rel="noopener noreferrer">Fórum</a></div>
+<div><h4>Comunidade</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh">Como entrar</a><a href="#sobre">Sobre</a><a href="#historia">Nossa história</a><a href="#missao">Missão, visão e valores</a><a href="#dedicatoria">Dedicatória</a><a href="#opinioes">Opiniões</a><a href="https://github.com/danielbarbosabr/Relay-Community/discussions/new?category=polls" target="_blank" rel="noopener noreferrer">Fórum</a></div>
 <div><h4>Canais</h4><a href="https://chat.whatsapp.com/IobXE71koE8FQUmOJOhEHh"><i class="bi bi-whatsapp"></i> WhatsApp</a><a href="https://disboard.org/pt-br/server/1065813783437643837" target="_blank" rel="noopener noreferrer"><i class="bi bi-discord"></i> Discord</a><a href="https://www.linkedin.com/in/daniel-barbosa-4181b4266" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a></div>
 <div><h4>Regras</h4><a href="#regras">Guia rápido</a><a href="#etiqueta">Etiqueta para perguntas</a><a href="#penalidades">Penalidades</a><a href="https://creativecommons.org/publicdomain/zero/1.0/">Licença CC0</a></div>
 </div>

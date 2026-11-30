@@ -312,3 +312,17 @@ kbd{font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 16px;
 .contrib p{text-wrap:pretty}
 .contrib .nb{white-space:nowrap}
 .form-star{justify-content:flex-start;margin:0 0 4px}
+
+/* Formulário de opinião: rótulos e avaliação por estrelas */
+.form .fl{font-size:13px;font-weight:600;color:var(--mut);padding:0;margin:0 0 -4px}
+.rate{border:0;margin:0;padding:0;display:grid;gap:6px;min-width:0}
+.rate legend{padding:0;margin-bottom:6px}
+.rate-stars{position:relative;display:inline-flex;flex-direction:row-reverse;justify-content:flex-end;gap:4px;width:max-content}
+.rate-stars input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.rate-stars label{font-size:34px;line-height:1;color:var(--line);cursor:pointer;transition:color .15s,transform .15s}
+.rate-stars label:hover,.rate-stars label:hover~label,.rate-stars input:checked~label{color:var(--warn)}
+.rate-stars label:hover{transform:scale(1.12)}
+.rate-stars input:focus-visible+label{outline:2px solid var(--b1);outline-offset:3px;border-radius:6px}
+.rate-txt{font-size:13px;color:var(--mut)}
+.stack .pname-sub{display:inline-block;font-size:13px;color:var(--mut);text-decoration:none;margin:-2px 0 8px}
+@media(prefers-reduced-motion:reduce){.rate-stars label{transition:none}}
