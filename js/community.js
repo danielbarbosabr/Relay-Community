@@ -77,7 +77,10 @@
   // nada encontrado / erro: imagem + legenda pequena + link para o GitHub
   function notFound() {
     var e = h("div", "empty nf");
-    var im = h("img", "nf-img"); im.src = GIF; im.alt = ""; im.width = 111; im.referrerPolicy = "no-referrer"; im.onerror = function () { im.remove(); };
+    var im = h("img", "nf-img"); im.alt = ""; im.width = 111; im.referrerPolicy = "no-referrer";
+    // se o link do GIF não carregar, mostra um ícone no lugar
+    im.onerror = function () { var ic = h("i", "bi bi-emoji-neutral"); ic.style.fontSize = "48px"; ic.style.color = "var(--b2)"; im.replaceWith(ic); };
+    im.src = GIF;
     var t = h("small", null, "Não foi possível localizar nada por aqui. "), a = h("a", null, "Ver no GitHub");
     a.href = "https://github.com/" + REPO + "/issues"; a.target = "_blank"; a.rel = "noopener noreferrer";
     t.appendChild(a); e.appendChild(im); e.appendChild(t); return e;
