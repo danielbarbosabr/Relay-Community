@@ -13,8 +13,9 @@
     e.preventDefault(); var f = e.target;
     var role = f.role.value.trim(), nome = f.nome.value.trim(), nota = f.nota.value;
     if (!nota) { $("rate-txt").textContent = "Escolha de 1 a 5 estrelas."; return; }
-    var body = "Nome: " + nome + "\nNota: " + nota + "\n\n" + f.text.value.trim();
-    go(newUrl("show-and-tell", "Opinião · " + (role || "Visitante") + " · " + nome, body));
+    var n = +nota, estrelas = "★★★★★".slice(0, n) + "☆☆☆☆☆".slice(0, 5 - n);
+    var body = "Nome: " + nome + "\nNota: " + nota + "\n" + (role ? "Perfil: " + role + "\n" : "") + "\n" + f.text.value.trim();
+    go(newUrl("show-and-tell", "Opinião · " + estrelas + " (" + nota + "/5) · " + nome, body));
     if (ready) $("after").hidden = false;
   });
   var LABELS = ["", "Ruim", "Pode melhorar", "Bom", "Muito bom", "Excelente"];
