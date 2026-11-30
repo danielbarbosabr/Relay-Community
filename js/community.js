@@ -1,4 +1,4 @@
-/* Fórum (polls) e opiniões (show-and-tell): cada formulário abre uma nova discussão no GitHub */
+/* Fórum (general) e opiniões (show-and-tell): cada formulário abre uma nova discussão no GitHub */
 (function () {
   "use strict";
   var REPO = "danielbarbosabr/Relay-Community";   // <- repositório da Relay
@@ -26,10 +26,12 @@
 
   $("f-forum").addEventListener("submit", function (e) {
     e.preventDefault(); var f = e.target;
-    var link = f.link.value.trim(), body = f.msg.value.trim();
+    var nome = f.nome.value.trim(), role = f.role.value.trim(), titulo = f.titulo.value.trim();
+    var link = f.link.value.trim(), msg = f.msg.value.trim();
+    // mesma estrutura da opinião: Nome / Perfil no topo, depois a mensagem
+    var body = "Nome: " + nome + "\n" + (role ? "Perfil: " + role + "\n" : "") + "\n" + msg;
     if (link) body += "\n\nLink: " + link;
-    go(newUrl("polls", f.titulo.value.trim(), body));
-    if (ready) $("after-f").hidden = false;
+    go(newUrl("general", titulo, body));
   });
 
   var tabs = document.querySelectorAll(".seg button");

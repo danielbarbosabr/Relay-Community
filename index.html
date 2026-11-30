@@ -182,6 +182,10 @@
 </form>
 <form id="f-forum" class="form" autocomplete="off" role="tabpanel" aria-labelledby="tab-fo" hidden>
 <h3>Abra uma conversa no fórum</h3>
+<label class="fl" for="f-nome">Seu nome</label>
+<input id="f-nome" name="nome" required maxlength="40" placeholder="Como quer ser chamado?">
+<label class="fl" for="f-role">Quem é você?</label>
+<input id="f-role" name="role" maxlength="40" placeholder="Ex.: Iniciante, Faculdade">
 <label class="fl" for="f-titulo">Título</label>
 <input id="f-titulo" name="titulo" required maxlength="80" placeholder="Sobre o que você quer falar?">
 <label class="fl" for="f-msg">Mensagem</label>
@@ -189,7 +193,6 @@
 <label class="fl" for="f-link">Anexar link (opcional)</label>
 <input id="f-link" name="link" type="url" pattern="https://.+" maxlength="300" placeholder="https://...">
 <button class="btn p" type="submit"><i class="bi bi-github"></i> Publicar com GitHub</button>
-<div id="after-f" class="after" hidden><b>Quase lá!</b> Confirme a publicação na aba do GitHub. Obrigado por participar!</div>
 </form>
 </div></section>
 
