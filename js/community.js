@@ -43,11 +43,14 @@
 
   var PANES = { op: ["f-opiniao", "l-op"], fo: ["f-forum", "l-fo"], su: ["f-sugestao", "l-su"] };
   var tabs = document.querySelectorAll(".seg button");
-  [].forEach.call(tabs, function (t) {
-    t.addEventListener("click", function () {
-      [].forEach.call(tabs, function (b) { var on = b === t; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
-      Object.keys(PANES).forEach(function (k) { PANES[k].forEach(function (id) { $(id).hidden = k !== t.dataset.tab; }); });
-    });
+  function showTab(key) {
+    [].forEach.call(tabs, function (b) { var on = b.dataset.tab === key; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+    Object.keys(PANES).forEach(function (k) { PANES[k].forEach(function (id) { $(id).hidden = k !== key; }); });
+  }
+  [].forEach.call(tabs, function (t) { t.addEventListener("click", function () { showTab(t.dataset.tab); }); });
+  // links de fora do fórum (ex.: Guia rápido) que abrem direto uma aba, como o formulário de sugestões
+  [].forEach.call(document.querySelectorAll("[data-open-tab]"), function (a) {
+    a.addEventListener("click", function () { showTab(a.dataset.openTab); });
   });
 
   // ---- lista de publicações (lidas direto da API pública de Issues do GitHub) ----

@@ -350,4 +350,3 @@ kbd{font:600 15px ui-monospace,SFMono-Regular,Menlo,monospace;padding:10px 16px;
 .lista + .form{margin-top:32px}
 @media(max-width:480px){.seg{gap:3px}.seg button{padding:10px 6px;gap:5px;font-size:13px}}
 
-.lista .nsub{text-align:center;margin:-8px auto 20px;font-size:14px}
